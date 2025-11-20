@@ -1,0 +1,43 @@
+------------------------------------------------ACTIVITÉ 1------------------------------------------------
+Entrez le nom du h�ro :
+grmpk
+
+
+Entrez le genre du h�ro (male/femelle) :
+male
+
+------------------------------------------------ACTIVITÉ 2------------------------------------------------
+Entrez la race des monstres (Orques, Trolls, Vampires) :
+vampires
+
+
+Entrez le nombre monstres :
+3
+Modifié par Abdou de Adam:
+
+
+
+------------------------------------------------ACTIVITÉ 3------------------------------------------------
+--------------------------------------------------------------------------------
+********************************Bataille 1 ********************************
+--------------------------------------------------------------------------------
+
+------------------------------------------------FRAGMENT 1 (STATS DE TOUS LES PERSONNAGES DE LA PARTIE)------------------------------------------------
+Nom du h�ro : grmpk Genre du h�ro : male Nombre de munitions : 10 Nombre de points de vie : 10.
+Nom du monstre : Monstre Race du monstre : OrqueM�chant Nombre de munitions : 1 Nombre de points de vie : 1
+Nom du monstre : Monstre Race du monstre : OrqueM�chant Nombre de munitions : 1 Nombre de points de vie : 1
+Nom du monstre : Monstre Race du monstre : OrqueM�chant Nombre de munitions : 1 Nombre de points de vie : 1
+
+------------------------------------------------FRAGMENT 2 (BOUCLE DES COMBATS)------------------------------------------------
+Attaque h�ro :
+Entrez le nombre de munitions d�sir� (1, 2, ou 3):
+3
+L'entit� est morte au combat...
+L'entit� est morte au combat...
+Attaque monstre :
+Le nombre de munitions doit �tre sup�rieur � 0
+
+------------------------------------------------FRAGMENT 3 (VICTOIRE / DEFAITE)------------------------------------------------
+--------------------------------------------------------------------------------
+Nom du h�ro : grmpk Genre du h�ro : male Nombre de munitions : 7 Nombre de points de vie : 9.
+--------------------------------------------------------------------------------

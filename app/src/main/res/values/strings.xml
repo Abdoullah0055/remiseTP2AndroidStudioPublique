@@ -1,0 +1,41 @@
+<resources>
+    <!-- Général -->
+    <string name="app_name">Travail_Pratique_2</string>
+
+    <!-- Activité 1 (MainActivity) -->
+    <string name="nomChevalier">Entrez votre nom, chevalier.</string>
+    <string name="entrezNom">Entrez votre nom ici</string>
+    <string name="btnBataille">Partir en guerre</string>
+    <string name="radioHomme">Homme</string>
+    <string name="radioFemme">Femme</string>
+
+    <!-- Activité 2 -->
+    <string name="texte_nb_monstres">Entrez le nombre de monstres :</string>
+    <string name="texte_race_monstre">Choisir la race de monstre :</string>
+    <string name="texte_monstres">Monstres</string>
+    <string name="radio_vampire">Vampire</string>
+    <string name="radio_ogre">Ogre</string>
+    <string name="radio_troll">Troll</string>
+    <string name="btn_suivant">Suivant</string>
+    <string name="hint_nb_monstres">Nombre de monstres</string>
+
+    <!-- Activité 3 -->
+    <string name="heroStats">Stats du héro et des monstres</string>
+    <string name="btnGuerre">Partir en guerre</string>
+    <string name="txtRegles">Si tu lis cette lettre, alors il reste encore un mince espoir. Le monde est en train de s’effondrer, dévoré par des monstres que rien n’arrête… rien, sauf toi. Tu es le dernier capable de les affronter. Tu dois les éliminer jusqu’au dernier. Ne gaspille aucune balle — quand tes munitions seront à zéro, ce sera ta fin… et la nôtre. Si l’un de ces monstres te tombe dessus avant que tu ne l’abattes, tout sera perdu. Courage. On compte sur toi. Va les affronter, et pars en guerre.</string>
+
+    <!-- Activité 4 -->
+    <string name="hintMunition">Nombre de munitions</string>
+    <string name="btnTourMonstre">Tour du monstre</string>
+
+    <!-- Activité 5 / Fin de jeu -->
+    <string name="btn_rejouer">Rejouer</string>
+
+    <!-- Fragments -->
+    <string name="video_url_defaite">https://archive.org/download/youtube-vKjdlEOEhrc/vKjdlEOEhrc.mp4</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+</resources>
